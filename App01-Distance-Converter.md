@@ -66,16 +66,18 @@ Screen shots showing that the outstanding features are working
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
+![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test1.png)
+![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test2.png)
+![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test3.png)
 
 *This screen shot needs replacing by the students own unit testing*
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 2 miles is 10560 feet | |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | 10560 feet is 2 miles | |
+| 03 | Miles to Metres | miles = 3.0 | 4828.019 | 3 miles is 4828.019 metres | |
 | 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
 | 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
 | 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |

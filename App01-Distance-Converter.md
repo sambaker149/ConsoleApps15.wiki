@@ -42,21 +42,26 @@ Only one of the the following features is required to achieve an outstanding app
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
 
-## Required Screen Shots
-### Screen Shot 1 
+## Required Screenshots
+### Screenshot 1 
 One Sample Conversion with valid data
 
-![Screen Shot](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/screenshot1.PNG)
-### Screen Shot 2 
+![Screenshot](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/screenshot1.PNG)
+### Screenshot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
-### Screen Shot 3
+
+![Screenshot](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/screenshot2.png)
+### Screenshot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
-### Screen Shot 4
+
+![Screenshot](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/screenshot3.png)
+### Screenshot 4
 Screen shots showing that the outstanding features are working
 
+![Screenshot](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/screenshot4.png)
 ## Feature Testing
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.

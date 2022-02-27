@@ -64,7 +64,6 @@ Screen shots showing that the outstanding features are working
 ![Screenshot](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/screenshot4.png)
 ## Feature Testing
 ### Unit Testing (50% of Testing)
-For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -86,9 +85,9 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | Inches = 15in | Error Message & Repeat| Number is Invalid - Try Again. Prompts User for Choice | |
+| 02 | Invalid distance | Kilometres = -25 | Error Message & Repeat | -25 Kilometres is -984252.5 Inches | Completed the Conversion using Negative Numbers |
+| 03 | Invalid unit choice | Choice = 10 | Error Message & Repeat | Number must be between 1 and 6. Prompts User for Choice | |
 
 ![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test7.png)
 ![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test8.png)

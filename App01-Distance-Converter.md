@@ -66,21 +66,22 @@ Screen shots showing that the outstanding features are working
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
-![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test1.png)
-![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test2.png)
-![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test3.png)
-
-*This screen shot needs replacing by the students own unit testing*
-
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 | 2 miles is 10560 feet | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 | 10560 feet is 2 miles | |
-| 03 | Miles to Metres | miles = 3.0 | 4828.019 | 3 miles is 4828.019 metres | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | Miles = 2.0 | 10560 | 2 Miles is 10560 Feet | |
+| 02 | Feet to Miles | Feet = 10560 | 2.0 | 10560 Feet is 2 Miles | |
+| 03 | Miles to Metres | Miles = 3.0 | 4828.019 | 3 Miles is 4828.019 Metres | |
+| 04 | Metres to Feet| Metres = 10 | 32.0841 | 10 Metres is 32.0841 Feet | |
+| 05 | Feet to Centimetres | Feet = 12 | 365.76 | 12 Feet is 365.76 Centimetres | |
+| 06 | Centimetres to Inches | Centimetres = 123 | 48.425223 | 123 Centimetres is 48.425223 Inches | |
+
+![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test1.png)
+![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test2.png)
+![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test3.png)
+![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test4.png)
+![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test5.png)
+![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test6.png)
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -88,6 +89,10 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
 | 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+
+![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test7.png)
+![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test8.png)
+![Unit Testing](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App01/test9.png)
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*

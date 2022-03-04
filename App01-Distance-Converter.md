@@ -83,9 +83,8 @@ Screen shots showing that the outstanding features are working
 | 03 | Invalid unit choice | Choice = 10 | Error Message & Repeat | Number must be between 1 and 6. Prompts User for Choice | |
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Addition of a web front end/interface
+2. Add ability to do more than one conversion 
+3. Print a short introduction to the application
+4. Addition of extra conversion units
+5. Different colours to discern between different actions

@@ -52,8 +52,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Outputting results
 4. Displaying a message to BAME groups    
 
-*Please replace this example console screen shot*    
-
 ![Screenshot](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App02/Screenshot.png)  
 
 ### Web Screen Shots 

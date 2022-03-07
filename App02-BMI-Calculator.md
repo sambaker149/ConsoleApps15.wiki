@@ -90,7 +90,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 24 | Min Obese Cl3 Metric | Height = 162.5cm , Weight = 97.7kg | BMI = 18 | BMI is 37, Obese Cl3 Range |  |
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
 1. Addition of more detail on web front end
 2. Add ability to convert between metric and imperial
 3. Print more detailed instructions in introduction 

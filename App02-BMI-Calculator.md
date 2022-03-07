@@ -91,8 +91,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Addition of more detail on web front end
+2. Add ability to convert between metric and imperial
+3. Print more detailed instructions in introduction 
+4. Addition of extra health information
+5. Different colours to discern between different actions

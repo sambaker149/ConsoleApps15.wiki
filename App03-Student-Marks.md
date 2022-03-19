@@ -36,7 +36,6 @@ The first version of this application will allow a tutor to enter a single mark 
 ![App03](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App03/consoleScreenshot3.png)
 
 ### Results of Unit Testing
-*Unit testing screen shot to be inserted by the student*
 ![Tests](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App03/unitTests.png)
 
 ## Evaluation

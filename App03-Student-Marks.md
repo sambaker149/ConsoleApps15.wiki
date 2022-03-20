@@ -40,9 +40,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ![Tests](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App03/unitTests.png)
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Ability to add more details about the student
+2. Add ability to add marks for multiple courses or modules
+3. Print more detailed instructions in introduction 
+4. Addition of filters to display marks only meeting certain criteria
+5. Different colours to discern between different actions

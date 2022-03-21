@@ -25,7 +25,8 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram
-*to be inserted by the student*
+![Use Cases](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App03/useCase.png)
+
 ### UML: Class Diagram 
 ![Class Diagram](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App03/classDiagram.png)
 

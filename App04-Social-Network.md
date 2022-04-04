@@ -23,6 +23,7 @@ The user can:-
 8. Like and unlike a particular post.
 ## Design
 ### UML: Use Case Diagram (16 marks)
+![Use Cases](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App04/Use%20cases.PNG)
 
 ### UML: Class Diagram (14 marks)
 ![Classes](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App04/Classes.PNG)
@@ -32,9 +33,8 @@ The user can:-
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Have Message and Photo Posts on same page
+2. Add ability to follow/friend
+3. Add a saved posts section
+4. Allow replies to comments
+5. Allow sharing of posts

@@ -6,4 +6,4 @@
 2. [App02: BMI Calculator](https://github.com/sambaker149/ConsoleApps15/wiki/App02-BMI-Calculator)
 3. [App03: Student Marks](https://github.com/sambaker149/ConsoleApps15/wiki/App03-Student-Marks)
 4. [App04: Social Network](https://github.com/sambaker149/ConsoleApps15/wiki/App04-Social-Network)
-5. [App05: RPS Game](https://github.com/sambaker149/ConsoleApps15/wiki/App06-RPS-Game)
+5. [App06: RPS Game](https://github.com/sambaker149/ConsoleApps15/wiki/App06-RPS-Game)

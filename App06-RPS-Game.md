@@ -24,19 +24,15 @@ The application should:
 3. Let the player select between Rock, Paper and Scissors
 4. Randomly selects between Rock, Paper and Scissors
 5. Update the game score at the end of each round.
-
 ## Advanced Features
 6. Display who the winner is at the end of a game.
 7. Ask the player at the end of a game if they want to play again.
 8. Restart the game if required.
-
 ## Outstanding Features
 9. High Score Table
 10. Two Human Player Version 
-      
 ## Game Use Case Diagram (20 Marks)
 ![Use Cases](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/Use%20cases.PNG)
-
 ## Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 ## Game Class Diagram (20 marks)
@@ -44,14 +40,11 @@ The application should:
 ## Game Testing
 ### Unit Tests
 ![Unit Tests](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/unitTests.png)
-
-### Screen Shots (20 Marks)
+### Screenshots (20 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
-
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
-
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation

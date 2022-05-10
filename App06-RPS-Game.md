@@ -42,11 +42,16 @@ The application should:
 ## Game Class Diagram (20 marks)
 *This must be reverse engineered after coding is completed*
 ## Game Testing
+### Unit Tests
+![Unit Tests](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/unitTests.png)
+
 ### Screen Shots (20 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
+
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation

@@ -41,7 +41,17 @@ The application should:
 ### Unit Tests
 ![Unit Tests](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/unitTests.png)
 ### Screenshots (20 Marks)
-*At least 4 screen shots Game start, middle and ending (win and lose)*
+Win
+![Winning the Game](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/screenshot2.png)
+![Winning the Game](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/screenshot2.2.png)
+
+Draw
+![Drawing the Game](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/screenshot1.png)
+![Drawing the Game](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/screenshot1.2.png)
+
+Lose
+![Losing the Game](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/screenshot3.png)
+![Losing the Game](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/screenshot3.2.png)
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*

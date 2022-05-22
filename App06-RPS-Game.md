@@ -34,7 +34,7 @@ The application should:
 ## Game Use Case Diagram (20 Marks)
 ![Use Cases](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/Use%20cases.PNG)
 ## Use Case Descriptions (20 Marks)
-*This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+The User starts the game and sets the last round. They select their choice between Rock, Paper or Scissors. The Computer then makes a choice using a random generator. The round is then scored depending on the choices each player of the game made. After all rounds have been played, the final scores are displayed to the user and the game finishes.
 ## Game Class Diagram (20 marks)
 *This must be reverse engineered after coding is completed*
 ## Game Testing
@@ -44,22 +44,18 @@ The application should:
 #### Winning the Game
 ![Winning the Game](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/screenshot2.png)
 ![Winning the Game](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/screenshot2.2.png)
-
 #### Draw
 ![Drawing the Game](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/screenshot1.png)
 ![Drawing the Game](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/screenshot1.2.png)
-
 #### Losing the Game
 ![Losing the Game](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/screenshot3.png)
 ![Losing the Game](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/screenshot3.2.png)
-
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
-*An live demonstration or video example of loosing the game*
+*An live demonstration or video example of losing the game*
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Addition of a graphic user interface
+2. Add a feature for a random number of rounds
+3. Allow two human players to play against each other
+4. Create the ability to view score history
+5. Score leaderboard

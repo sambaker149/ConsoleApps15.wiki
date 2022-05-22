@@ -36,7 +36,7 @@ The application should:
 ## Use Case Descriptions (20 Marks)
 The User starts the game and sets the last round. They select their choice between Rock, Paper or Scissors. The Computer then makes a choice using a random generator. The round is then scored depending on the choices each player of the game made. After all rounds have been played, the final scores are displayed to the user and the game finishes.
 ## Game Class Diagram (20 marks)
-*This must be reverse engineered after coding is completed*
+![Class Diagram](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/classDiagram.png)
 ## Game Testing
 ### Unit Tests
 ![Unit Tests](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/unitTests.png)

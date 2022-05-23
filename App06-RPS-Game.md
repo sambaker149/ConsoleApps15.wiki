@@ -25,6 +25,8 @@ The User starts the game and sets the last round. They select their choice betwe
 ### Unit Tests
 ![Unit Tests](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/unitTests.png)
 ### Screenshots (20 Marks)
+#### Entering Name and Rounds
+![Entering Name and Rounds](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/screenshot4.png)
 #### Winning the Game
 ![Winning the Game](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/screenshot2.png)
 ![Winning the Game](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App06/screenshot2.2.png)
